@@ -1,6 +1,144 @@
-<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="tao-boi" content="video-tuong-tac"><title>Bài học video tương tác</title>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;700;800&display=swap"><style>
-*{box-sizing:border-box}body{margin:0;background:#f2f5f4;color:#15272a;font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}header{background:#10302f;color:#fff;padding:34px 0}header p{margin:4px 0 0;color:#cfe0dd}h1{margin:0;font-size:28px}
-.k{max-width:1100px;margin:0 auto;padding:0 20px}h2{font-size:19px;margin:28px 0 12px}ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}a{display:block;height:100%;background:#fff;border:1px solid #d5dfdd;border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;padding-bottom:14px}a:hover,a:focus-visible{border-color:#2347b8;outline:0;box-shadow:0 0 0 2px #2347b8}
-img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:12px}b,span{display:block;padding:0 14px}span{color:#566a6d;font-size:14.5px;margin-top:3px}main{padding-bottom:40px}</style></head>
-<body><header><div class="k"><h1>Bài học video tương tác</h1><p>Giáo viên: Cao Minh Khương · Đơn vị: Trường THPT Tân Túc</p><p>Chọn bài để học. Video tự dừng để hỏi, bài làm được lưu trên máy.</p></div></header><main class="k"><h2>Toán 12, Chương trình mới</h2><ul><li><a href="toan12-khai-niem-nguyen-ham/"><img src="https://i.ytimg.com/vi/LscDajYlLuU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Khái niệm nguyên hàm của hàm số</b><span>11 phút, 5 trạm dừng, 10 câu luyện tập</span></a></li></ul></main></body></html>
+<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="tao-boi" content="video-tuong-tac"><title>Bài học video tương tác — Thầy Cao Minh Khương</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"><style>
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5f4;color:#15272a;font:16px/1.55 "Be Vietnam Pro",system-ui,sans-serif}
+header{position:relative;overflow:hidden;background:linear-gradient(135deg,#0b1f3a 0%,#123659 52%,#0f4342 100%);color:#fff;padding:38px 0 42px;border-bottom:4px solid #38bdf8}
+header::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.045) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.045) 1px,transparent 1px);background-size:28px 28px;pointer-events:none}
+.k{max-width:1120px;margin:0 auto;padding:0 20px;position:relative;z-index:1}
+.bia{display:grid;grid-template-columns:1.15fr 1fr;gap:28px;align-items:center}
+.nhan-truong{display:inline-flex;align-items:center;gap:8px;padding:5px 12px;border-radius:999px;background:rgba(56,189,248,.16);border:1px solid rgba(125,211,252,.35);color:#bae6fd;font-size:12.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;margin-bottom:12px}
+h1{margin:0;font-size:clamp(26px,3.6vw,36px);line-height:1.2;letter-spacing:-.02em}
+.gv-box{display:flex;flex-wrap:wrap;gap:10px 18px;margin:14px 0 12px;padding:11px 15px;border-radius:12px;background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.18);backdrop-filter:blur(4px);font-size:14.5px;color:#f0f9ff}
+.gv-box span{display:inline-flex;align-items:center;gap:6px}
+.gv-box strong{color:#fff;font-weight:700}
+.gv-box a{color:#fde047;font-weight:700;text-decoration:none}
+.gv-box a:hover{text-decoration:underline}
+.mo-ta{margin:0;color:#cbd5e1;font-size:15px;max-width:52ch}
+.hinh-toan{background:rgba(8,22,42,.52);border:1px solid rgba(148,163,184,.24);border-radius:16px;padding:12px;box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.hinh-toan svg{display:block;width:100%;height:auto}
+h2{font-size:20px;margin:30px 0 14px;color:#0f2942}
+ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(275px,1fr));gap:18px}
+main a{display:block;height:100%;background:#fff;border:1px solid #d5dfdd;border-radius:12px;overflow:hidden;color:inherit;text-decoration:none;padding-bottom:14px;transition:transform .15s,border-color .15s,box-shadow .15s}
+main a:hover,main a:focus-visible{border-color:#2347b8;outline:0;box-shadow:0 8px 22px rgba(35,71,184,.14);transform:translateY(-2px)}
+img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:12px}
+main b,main span{display:block;padding:0 14px}
+main span{color:#566a6d;font-size:14.5px;margin-top:4px}
+main{padding-bottom:46px}
+@media (max-width:860px){.bia{grid-template-columns:1fr;gap:20px}header{padding:28px 0 30px}}
+</style></head>
+<body>
+<header>
+  <div class="k bia">
+    <div>
+      <div class="nhan-truong">Trường THPT Tân Túc · Toán THPT</div>
+      <h1>Bài học video tương tác</h1>
+      <div class="gv-box">
+        <span>Giáo viên: <strong>Thầy Cao Minh Khương</strong></span>
+        <span>Đơn vị: <strong>Trường THPT Tân Túc</strong></span>
+        <span>SĐT: <a href="tel:0389948120">0389948120</a></span>
+      </div>
+      <p class="mo-ta">Chọn bài để học. Video tự dừng ở từng trạm câu hỏi, có gợi ý từng bước, thẻ ghi nhớ, bài luyện tập và tự động lưu tiến độ trên máy.</p>
+    </div>
+    <div class="hinh-toan" aria-label="Minh họa toán học: diện tích hình phẳng tích phân, thể tích khối tròn xoay và hình học không gian Oxyz">
+      <svg viewBox="0 0 540 250" xmlns="http://www.w3.org/2000/svg" role="img">
+        <defs>
+          <linearGradient id="gArea" x1="0" y1="0" x2="0" y2="1">
+            <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.65"/>
+            <stop offset="100%" stop-color="#2563eb" stop-opacity="0.18"/>
+          </linearGradient>
+          <linearGradient id="gSolid" x1="0" y1="0" x2="1" y2="0">
+            <stop offset="0%" stop-color="#f59e0b" stop-opacity="0.55"/>
+            <stop offset="50%" stop-color="#fde047" stop-opacity="0.32"/>
+            <stop offset="100%" stop-color="#fb923c" stop-opacity="0.6"/>
+          </linearGradient>
+          <radialGradient id="gSphere" cx="35%" cy="30%" r="68%">
+            <stop offset="0%" stop-color="#a7f3d0" stop-opacity="0.55"/>
+            <stop offset="65%" stop-color="#14b8a6" stop-opacity="0.22"/>
+            <stop offset="100%" stop-color="#0f766e" stop-opacity="0.45"/>
+          </radialGradient>
+          <marker id="arr" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+            <path d="M1,2 L8,5 L1,8 Z" fill="#cbd5e1"/>
+          </marker>
+          <marker id="arrG" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5.5" markerHeight="5.5" orient="auto-start-reverse">
+            <path d="M1,2 L8,5 L1,8 Z" fill="#f472b6"/>
+          </marker>
+        </defs>
+
+        <!-- KHUNG 1: DIỆN TÍCH HÌNH PHẲNG (TÍCH PHÂN) -->
+        <g transform="translate(8,8)">
+          <rect x="0" y="0" width="168" height="234" rx="12" fill="rgba(15,23,42,.55)" stroke="rgba(56,189,248,.32)"/>
+          <text x="84" y="22" text-anchor="middle" fill="#7dd3fc" font-size="11.5" font-weight="700">Diện tích hình phẳng</text>
+          <!-- Trục tọa độ -->
+          <line x1="22" y1="162" x2="154" y2="162" stroke="#cbd5e1" stroke-width="1.3" marker-end="url(#arr)"/>
+          <line x1="34" y1="176" x2="34" y2="42" stroke="#cbd5e1" stroke-width="1.3" marker-end="url(#arr)"/>
+          <text x="150" y="176" fill="#cbd5e1" font-size="11" font-style="italic">x</text>
+          <text x="23" y="49" fill="#cbd5e1" font-size="11" font-style="italic">y</text>
+          <text x="23" y="174" fill="#94a3b8" font-size="10">O</text>
+          <!-- Miền tô diện tích giữa f(x) và g(x) từ a đến b -->
+          <path d="M 52,118 C 72,62 108,58 134,92 L 134,132 C 108,144 76,142 52,134 Z" fill="url(#gArea)"/>
+          <!-- Đường cong f(x) và g(x) -->
+          <path d="M 38,142 C 62,56 108,52 146,108" fill="none" stroke="#38bdf8" stroke-width="2.2"/>
+          <path d="M 38,130 C 74,144 108,144 146,126" fill="none" stroke="#93c5fd" stroke-width="1.6" stroke-dasharray="4 3"/>
+          <!-- Đường gióng a, b -->
+          <line x1="52" y1="118" x2="52" y2="162" stroke="#7dd3fc" stroke-width="1.1" stroke-dasharray="3 3"/>
+          <line x1="134" y1="92" x2="134" y2="162" stroke="#7dd3fc" stroke-width="1.1" stroke-dasharray="3 3"/>
+          <text x="52" y="175" text-anchor="middle" fill="#e0f2fe" font-size="11" font-style="italic">a</text>
+          <text x="134" y="175" text-anchor="middle" fill="#e0f2fe" font-size="11" font-style="italic">b</text>
+          <text x="92" y="114" text-anchor="middle" fill="#fff" font-size="14" font-weight="700" font-style="italic">S</text>
+          <text x="84" y="212" text-anchor="middle" fill="#bae6fd" font-size="11.5" font-weight="600">S = ∫ |f(x) − g(x)| dx</text>
+        </g>
+
+        <!-- KHUNG 2: THỂ TÍCH KHỐI TRÒN XOAY -->
+        <g transform="translate(186,8)">
+          <rect x="0" y="0" width="168" height="234" rx="12" fill="rgba(15,23,42,.55)" stroke="rgba(251,191,36,.32)"/>
+          <text x="84" y="22" text-anchor="middle" fill="#fde047" font-size="11.5" font-weight="700">Thể tích khối tròn xoay</text>
+          <!-- Trục quay Ox -->
+          <line x1="16" y1="114" x2="156" y2="114" stroke="#cbd5e1" stroke-width="1.3" marker-end="url(#arr)"/>
+          <text x="150" y="128" fill="#cbd5e1" font-size="11" font-style="italic">x</text>
+          <!-- Thân khối tròn xoay -->
+          <path d="M 42,84 C 66,64 104,68 128,76 L 128,152 C 104,160 66,164 42,144 Z" fill="url(#gSolid)"/>
+          <!-- Đường sinh trên & dưới -->
+          <path d="M 42,84 C 66,64 104,68 128,76" fill="none" stroke="#fde047" stroke-width="2.2"/>
+          <path d="M 42,144 C 66,164 104,160 128,152" fill="none" stroke="#fb923c" stroke-width="1.6"/>
+          <!-- Mặt cắt elip trái, giữa, phải -->
+          <ellipse cx="42" cy="114" rx="9" ry="30" fill="rgba(253,224,71,.16)" stroke="#fde047" stroke-width="1.5"/>
+          <ellipse cx="86" cy="114" rx="11" ry="43" fill="none" stroke="#fcd34d" stroke-width="1.2" stroke-dasharray="3 3"/>
+          <ellipse cx="128" cy="114" rx="11" ry="38" fill="rgba(251,146,60,.25)" stroke="#fdba74" stroke-width="1.6"/>
+          <!-- Mũi tên xoay -->
+          <path d="M 28,96 A 14,18 0 0,0 28,132" fill="none" stroke="#fde047" stroke-width="1.3" marker-end="url(#arr)"/>
+          <text x="42" y="176" text-anchor="middle" fill="#fef3c7" font-size="11" font-style="italic">a</text>
+          <text x="128" y="176" text-anchor="middle" fill="#fef3c7" font-size="11" font-style="italic">b</text>
+          <text x="84" y="212" text-anchor="middle" fill="#fef08a" font-size="11.5" font-weight="600">V = π ∫ [f(x)]² dx</text>
+        </g>
+
+        <!-- KHUNG 3: HÌNH HỌC KHÔNG GIAN Oxyz -->
+        <g transform="translate(364,8)">
+          <rect x="0" y="0" width="168" height="234" rx="12" fill="rgba(15,23,42,.55)" stroke="rgba(45,212,191,.34)"/>
+          <text x="84" y="22" text-anchor="middle" fill="#5eead4" font-size="11.5" font-weight="700">Hình học không gian Oxyz</text>
+          <!-- Mặt phẳng (P) -->
+          <polygon points="24,148 76,120 150,136 98,166" fill="rgba(45,212,191,.16)" stroke="#2dd4bf" stroke-width="1.4"/>
+          <text x="136" y="148" fill="#99f6e4" font-size="10.5">(α)</text>
+          <!-- Hệ trục Oxyz -->
+          <line x1="78" y1="138" x2="78" y2="44" stroke="#cbd5e1" stroke-width="1.3" marker-end="url(#arr)"/>
+          <line x1="78" y1="138" x2="148" y2="138" stroke="#cbd5e1" stroke-width="1.3" marker-end="url(#arr)"/>
+          <line x1="78" y1="138" x2="34" y2="174" stroke="#cbd5e1" stroke-width="1.3" marker-end="url(#arr)"/>
+          <text x="84" y="52" fill="#cbd5e1" font-size="11" font-style="italic">z</text>
+          <text x="148" y="131" fill="#cbd5e1" font-size="11" font-style="italic">y</text>
+          <text x="24" y="176" fill="#cbd5e1" font-size="11" font-style="italic">x</text>
+          <text x="66" y="134" fill="#94a3b8" font-size="10">O</text>
+          <!-- Mặt cầu (S) -->
+          <circle cx="104" cy="96" r="28" fill="url(#gSphere)" stroke="#5eead4" stroke-width="1.6"/>
+          <ellipse cx="104" cy="96" rx="28" ry="9" fill="none" stroke="#99f6e4" stroke-width="1.1" stroke-dasharray="3 3"/>
+          <circle cx="104" cy="96" r="2.5" fill="#fff"/>
+          <text x="109" y="94" fill="#fff" font-size="10.5" font-weight="700">I</text>
+          <!-- Vectơ pháp tuyến n -->
+          <line x1="56" y1="142" x2="56" y2="100" stroke="#f472b6" stroke-width="1.9" marker-end="url(#arrG)"/>
+          <text x="43" y="108" fill="#f9a8d4" font-size="11" font-weight="700" font-style="italic">n</text>
+          <text x="84" y="212" text-anchor="middle" fill="#99f6e4" font-size="11.5" font-weight="600">Ax + By + Cz + D = 0</text>
+        </g>
+      </svg>
+    </div>
+  </div>
+</header>
+<main class="k"><h2>Toán 12, Chương trình mới</h2><ul><li><a href="toan12-khai-niem-nguyen-ham/"><img src="https://i.ytimg.com/vi/LscDajYlLuU/mqdefault.jpg" alt="" width="320" height="180" loading="lazy"><b>Khái niệm nguyên hàm của hàm số</b><span>11 phút, 5 trạm dừng, 10 câu luyện tập</span></a></li></ul></main>
+</body></html>
